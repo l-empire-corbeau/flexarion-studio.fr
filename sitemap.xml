@@ -7,7 +7,7 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://flexarion-studio.fr/assets/images/screenshot.svg</image:loc>
+      <image:loc>https://flexarion-studio.fr/assets/images/screenshot.webp</image:loc>
       <image:title>Studio Flexarion - Simulation spatiale et Anni 2810 à Aix-en-Provence</image:title>
     </image:image>
     <image:image>
@@ -21,11 +21,11 @@
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://flexarion-studio.fr/assets/images/screenshot.svg</image:loc>
+      <image:loc>https://flexarion-studio.fr/assets/images/screenshot.webp</image:loc>
       <image:title>Capture d'écran in-game Anni 2810 - Mégastructure l'Artefact</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://flexarion-studio.fr/assets/images/schema-orbite.svg</image:loc>
+      <image:loc>https://flexarion-studio.fr/assets/images/schema-orbite.webp</image:loc>
       <image:title>Schéma orbital et intégrateur de Verlet Anni 2810</image:title>
     </image:image>
   </url>
@@ -35,11 +35,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://flexarion-studio.fr/assets/images/photo_groupe.svg</image:loc>
+      <image:loc>https://flexarion-studio.fr/assets/images/photo_groupe.webp</image:loc>
       <image:title>L'équipe fondatrice du Studio Flexarion à Aix-en-Provence</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://flexarion-studio.fr/assets/images/plan-acces-aix.svg</image:loc>
+      <image:loc>https://flexarion-studio.fr/assets/images/plan-acces-aix.webp</image:loc>
       <image:title>Plan d'accès au Studio Flexarion - Technopôle de l'Arbois Aix-en-Provence</image:title>
     </image:image>
   </url>
@@ -49,19 +49,19 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://flexarion-studio.fr/assets/images/nexus-void.svg</image:loc>
+      <image:loc>https://flexarion-studio.fr/assets/images/nexus_void.webp</image:loc>
       <image:title>Nexus Void - Roguelike spatial Flexarion</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://flexarion-studio.fr/assets/images/helios-protocol.svg</image:loc>
+      <image:loc>https://flexarion-studio.fr/assets/images/helios_protocol.webp</image:loc>
       <image:title>Helios Protocol - FPS tactique coopératif Flexarion</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://flexarion-studio.fr/assets/images/chronos-drift.svg</image:loc>
+      <image:loc>https://flexarion-studio.fr/assets/images/chronos-drift.webp</image:loc>
       <image:title>Chronos Drift - Puzzle narratif temporel Flexarion</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://flexarion-studio.fr/assets/images/stellar-forge.svg</image:loc>
+      <image:loc>https://flexarion-studio.fr/assets/images/stellar-forge.webp</image:loc>
       <image:title>Stellar Forge - Simulation colonie spatiale Flexarion</image:title>
     </image:image>
   </url>
@@ -77,7 +77,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://flexarion-studio.fr/assets/images/plan-acces-aix.svg</image:loc>
+      <image:loc>https://flexarion-studio.fr/assets/images/plan-acces-aix.webp</image:loc>
       <image:title>Plan de localisation du Studio Flexarion à Aix-en-Provence</image:title>
     </image:image>
   </url>
