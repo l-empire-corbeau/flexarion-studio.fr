@@ -7,6 +7,7 @@
     <title>Flexarion | Studio de Jeux Vidéo Hard-SF à Aix-en-Provence</title>
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <meta name="description" content="Flexarion est un studio indépendant de jeux vidéo de science-fiction à Aix-en-Provence. Découvrez Anni 2810, nos technologies et nos 29 devlogs.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#6d28d9">
     <link rel="manifest" href="manifest.json">
     <meta property="og:title" content="Flexarion | Studio Indépendant de Jeux Vidéo Science-Fiction">
@@ -14,12 +15,14 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://flexarion-studio.fr/">
     <meta property="og:image" content="https://flexarion-studio.fr/assets/images/screenshot.svg">
+    <meta property="og:image:alt" content="Rendu temps réel du moteur C++ Vulkan d'Anni 2810 en orbite autour de l'Artefact">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:site_name" content="Flexarion">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Flexarion | Studio Indépendant de Jeux Vidéo Science-Fiction">
     <meta name="twitter:description" content="Studio indépendant français créant des jeux de science-fiction immersifs. Physique réaliste, narration émergente, Aix-en-Provence.">
     <meta name="twitter:image" content="https://flexarion-studio.fr/assets/images/screenshot.svg">
+    <meta name="twitter:image:alt" content="Rendu temps réel du moteur C++ Vulkan d'Anni 2810 en orbite autour de l'Artefact">
     <script type="application/ld+json">
     [{
         "@context": "https://schema.org",
@@ -34,6 +37,7 @@
             "streetAddress": "Technopôle de l'Arbois, Avenue Louis Philibert",
             "addressLocality": "Aix-en-Provence",
             "postalCode": "13100",
+            "addressRegion": "Provence-Alpes-Côte d'Azur",
             "addressCountry": "FR"
         },
         "contactPoint": {
@@ -46,12 +50,8 @@
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "Flexarion",
-        "url": "https://flexarion-studio.fr",
-        "potentialAction": {
-            "@type": "SearchAction",
-            "target": "https://flexarion-studio.fr/?q={search_term_string}",
-            "query-input": "required name=search_term_string"
-        }
+        "url": "https://flexarion-studio.fr/",
+        "inLanguage": "fr-FR"
     },
     {
         "@context": "https://schema.org",
@@ -71,32 +71,40 @@
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": "Qu'est-ce que le studio Flexarion ?",
+                "name": "Qu'est-ce que le Studio Flexarion ?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Flexarion est un studio indépendant de développement de jeux vidéo spécialisé dans la science-fiction et la physique spatiale réaliste, fondé et basé à Aix-en-Provence en France."
+                    "text": "Flexarion est un studio indépendant de développement de jeux vidéo spécialisé dans la hard science-fiction et les simulations spatiales exigeantes, fondé à Aix-en-Provence."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Quel est le jeu phare développé par Flexarion ?",
+                "name": "Où se situe le Studio Flexarion en France ?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Le jeu phare de Flexarion est Anni 2810, un Tactical-RPG spatial de hard science-fiction avec modélisation newtonienne des trajectoires, exploration procédurale de mégastructures et survie d'équipage."
+                    "text": "Le studio est basé à Aix-en-Provence (13100), dans le sud de la France, au sein de la technopole d'Aix-Marseille."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Où est localisé le studio Flexarion ?",
+                "name": "Quel est le titre phare développé par Flexarion ?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Le Studio Flexarion est implanté à Aix-en-Provence (13100), dans la région Provence-Alpes-Côte d'Azur, à proximité du Technopôle de l'Arbois."
+                    "text": "Notre titre phare est Anni 2810, un Tactical-RPG spatial de hard science-fiction dont le lancement en Steam Early Access est prévu pour fin 2026."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Comment suivre les avancées de développement du studio ?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Notre équipe publie régulièrement des retours techniques approfondis dans nos 29 carnets de bord (devlogs) et partage ses annonces officielles via notre espace presse."
                 }
             }
         ]
     }]
     </script>
-    <link rel="preload" href="assets/stylesheets/style.css?v=4" as="style"><link rel="stylesheet" href="assets/stylesheets/style.css?v=4">
+    <link rel="stylesheet" href="assets/stylesheets/style.css?v=5">
     <link rel="canonical" href="https://flexarion-studio.fr/">
     <link rel="alternate" hreflang="fr-fr" href="https://flexarion-studio.fr/">
 </head>
@@ -104,10 +112,10 @@
 
     <header>
         <nav aria-label="Navigation principale">
-            <p class="logo"><a href="index.html"><img src="assets/images/logo.svg" alt="Logo Studio Flexarion" class="logo-icon" width="26" height="26"><strong>Flexarion</strong></a></p>
+            <p class="logo"><a href="./"><img src="assets/images/logo.svg" alt="Logo Studio Flexarion" class="logo-icon" width="24" height="24"><strong>Flexarion</strong></a></p>
             <button class="menu-toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false"><span></span><span></span><span></span></button>
             <ul>
-                <li><a href="index.html" aria-current="page">Accueil</a></li>
+                <li><a href="./" aria-current="page">Accueil</a></li>
                 <li><a href="studio.html">Le Studio</a></li>
                 <li><a href="anni-2810.html">Anni 2810</a></li>
                 <li><a href="jeux.html">Catalogue</a></li>
@@ -129,7 +137,7 @@
                 <a href="studio.html" class="btn btn-secondary">Le Studio</a>
             </p>
             <figure class="media-container">
-                <img src="assets/images/screenshot.svg" alt="Capture d'écran du moteur C++ Vulkan d'Anni 2810 en orbite autour de l'Artefact" width="1920" height="1080">
+                <img src="assets/images/screenshot.svg" alt="Capture d'écran du moteur C++ Vulkan d'Anni 2810 en orbite autour de l'Artefact" width="1920" height="1080" fetchpriority="high" decoding="async">
                 <figcaption>Rendu temps réel du moteur de simulation spatiale Flexarion &mdash; Approche orbitale de l'Explorateur Anni vers l'Artefact.</figcaption>
             </figure>
         </section>
@@ -147,7 +155,7 @@
                     <span class="genre-tag">Survie</span>
                     <h3>Anni 2810</h3>
                     <p>Notre titre phare : un <strong>Tactical-RPG spatial</strong> exigeant où chaque décision tactique engage la survie de tout un équipage. Mécanique céleste réaliste, exploration d'une mégastructure alien générée de manière procédurale, combats au tour par tour en apesanteur et gestion de la santé mentale de vos astronautes dans les profondeurs de la ceinture de Kuiper.</p>
-                    <p><a href="anni-2810.html" style="font-weight:600;">Consulter la page dédiée d'Anni 2810 →</a></p>
+                    <p><a href="anni-2810.html" class="link-strong">Consulter la page dédiée d'Anni 2810 →</a></p>
                 </article>
 
                 <article class="card game-card">
@@ -314,7 +322,7 @@
 
     <footer>
         <nav aria-label="Pied de page">
-            <a href="index.html">Accueil</a>
+            <a href="./">Accueil</a>
             <a href="studio.html">Le Studio</a>
             <a href="anni-2810.html">Anni 2810</a>
             <a href="jeux.html">Catalogue</a>
@@ -325,7 +333,7 @@
         <p>&copy; 2026 Studio Flexarion &mdash; Tous droits réservés. Studio de développement indépendant de jeux vidéo de science-fiction, Aix-en-Provence, France.</p>
     </footer>
 
-    <script>document.querySelector('.menu-toggle').addEventListener('click',function(){this.classList.toggle('active');document.querySelector('nav ul').classList.toggle('nav-open');this.setAttribute('aria-expanded',this.classList.contains('active'))})</script>
+    <script defer src="assets/scripts/main.js"></script>
 </body>
 </html>
 

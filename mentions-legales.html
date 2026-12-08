@@ -10,17 +10,17 @@
     <meta name="robots" content="noindex, follow">
     <meta name="theme-color" content="#6d28d9">
     <link rel="manifest" href="manifest.json">
-    <link rel="preload" href="assets/stylesheets/style.css?v=4" as="style"><link rel="stylesheet" href="assets/stylesheets/style.css?v=4">
+    <link rel="stylesheet" href="assets/stylesheets/style.css?v=5">
     <link rel="canonical" href="https://flexarion-studio.fr/mentions-legales.html">
 </head>
 <body>
 
     <header>
         <nav aria-label="Navigation principale">
-            <p class="logo"><a href="index.html"><img src="assets/images/logo.svg" alt="Logo Studio Flexarion" class="logo-icon" width="26" height="26"><strong>Flexarion</strong></a></p>
+            <p class="logo"><a href="./"><img src="assets/images/logo.svg" alt="Logo Studio Flexarion" class="logo-icon" width="24" height="24"><strong>Flexarion</strong></a></p>
             <button class="menu-toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false"><span></span><span></span><span></span></button>
             <ul>
-                <li><a href="index.html">Accueil</a></li>
+                <li><a href="./">Accueil</a></li>
                 <li><a href="studio.html">Le Studio</a></li>
                 <li><a href="anni-2810.html">Anni 2810</a></li>
                 <li><a href="jeux.html">Catalogue</a></li>
@@ -33,7 +33,7 @@
     <main>
         <nav class="breadcrumbs" aria-label="Fil d'Ariane">
             <ol>
-                <li><a href="index.html">Accueil</a></li>
+                <li><a href="./">Accueil</a></li>
                 <li aria-current="page">Mentions Légales</li>
             </ol>
         </nav>
@@ -84,7 +84,7 @@
 
     <footer>
         <nav aria-label="Pied de page">
-            <a href="index.html">Accueil</a>
+            <a href="./">Accueil</a>
             <a href="studio.html">Le Studio</a>
             <a href="anni-2810.html">Anni 2810</a>
             <a href="jeux.html">Catalogue</a>
@@ -95,13 +95,7 @@
         <p>&copy; 2026 Studio Flexarion &mdash; Tous droits réservés. Studio de développement indépendant de jeux vidéo de science-fiction, Aix-en-Provence, France.</p>
     </footer>
 
-    <script>
-        document.querySelector('.menu-toggle').addEventListener('click', function() {
-            this.classList.toggle('active');
-            document.querySelector('nav ul').classList.toggle('nav-open');
-            this.setAttribute('aria-expanded', this.classList.contains('active'));
-        });
-    </script>
+    <script defer src="assets/scripts/main.js"></script>
 </body>
 </html>
 

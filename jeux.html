@@ -7,6 +7,7 @@
     <title>Jeux Vidéo Flexarion | Catalogue Hard Science-Fiction</title>
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <meta name="description" content="Catalogue des jeux de science-fiction du Studio Flexarion à Aix-en-Provence : Anni 2810, Nexus Void, Helios Protocol, Chronos Drift et Stellar Forge.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#6d28d9">
     <link rel="manifest" href="manifest.json">
     <meta property="og:title" content="Nos Jeux | Flexarion Studio — Jeux Vidéo Science-Fiction">
@@ -14,13 +15,16 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://flexarion-studio.fr/jeux.html">
     <meta property="og:image" content="https://flexarion-studio.fr/assets/images/screenshot.svg">
+    <meta property="og:image:alt" content="Catalogue des jeux vidéo de science-fiction du Studio Flexarion">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:site_name" content="Flexarion">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Nos Jeux | Flexarion Studio">
     <meta name="twitter:description" content="Jeux vidéo de science-fiction indépendants : Anni 2810, Nexus Void, Helios Protocol, Chronos Drift, Stellar Forge.">
     <meta name="twitter:image" content="https://flexarion-studio.fr/assets/images/screenshot.svg">
+    <meta name="twitter:image:alt" content="Catalogue des jeux vidéo de science-fiction du Studio Flexarion">
     <script type="application/ld+json">
+    [
     {
         "@context": "https://schema.org",
         "@type": "ItemList",
@@ -38,7 +42,7 @@
                     "gamePlatform": "PC",
                     "applicationCategory": "Game",
                     "author": {"@type": "Organization", "name": "Flexarion"},
-                    "url": "https://flexarion-studio.fr/jeux.html#anni-2810"
+                    "url": "https://flexarion-studio.fr/anni-2810.html"
                 }
             },
             {
@@ -94,9 +98,28 @@
                 }
             }
         ]
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://flexarion-studio.fr/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Catalogue des Jeux",
+                "item": "https://flexarion-studio.fr/jeux.html"
+            }
+        ]
     }
+    ]
     </script>
-    <link rel="preload" href="assets/stylesheets/style.css?v=4" as="style"><link rel="stylesheet" href="assets/stylesheets/style.css?v=4">
+    <link rel="stylesheet" href="assets/stylesheets/style.css?v=5">
     <link rel="canonical" href="https://flexarion-studio.fr/jeux.html">
     <link rel="alternate" hreflang="fr-fr" href="https://flexarion-studio.fr/jeux.html">
 </head>
@@ -104,10 +127,10 @@
 
     <header>
         <nav aria-label="Navigation principale">
-            <p class="logo"><a href="index.html"><img src="assets/images/logo.svg" alt="Logo Studio Flexarion" class="logo-icon" width="26" height="26"><strong>Flexarion</strong></a></p>
+            <p class="logo"><a href="./"><img src="assets/images/logo.svg" alt="Logo Studio Flexarion" class="logo-icon" width="24" height="24"><strong>Flexarion</strong></a></p>
             <button class="menu-toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false"><span></span><span></span><span></span></button>
             <ul>
-                <li><a href="index.html">Accueil</a></li>
+                <li><a href="./">Accueil</a></li>
                 <li><a href="studio.html">Le Studio</a></li>
                 <li><a href="anni-2810.html">Anni 2810</a></li>
                 <li><a href="jeux.html" aria-current="page">Catalogue</a></li>
@@ -121,7 +144,7 @@
         <!-- Fil d'Ariane -->
         <nav class="breadcrumbs" aria-label="Fil d'Ariane">
             <ol>
-                <li><a href="index.html">Accueil</a></li>
+                <li><a href="./">Accueil</a></li>
                 <li aria-current="page">Catalogue des Jeux</li>
             </ol>
         </nav>
@@ -142,7 +165,7 @@
                 <span class="genre-tag">Tactical-RPG</span>
                 <span class="genre-tag">Hard Science-Fiction</span>
                 <span class="genre-tag">Simulation de Survie</span>
-                <span class="status-badge status-active" style="position:static">Early Access — Fin 2026</span>
+                <span class="status-badge status-active status-badge-inline">Early Access — Fin 2026</span>
             </p>
             <p>Conçu et développé au cœur de la Provence par les équipes de <a href="studio.html">Flexarion</a>, <strong>Anni 2810</strong> est un Tactical-RPG spatial exigeant qui plonge les joueurs dans un huis clos cosmique où chaque décision tactique engage la survie de tout un équipage.</p>
             <p>
@@ -150,8 +173,8 @@
                 <a href="#visuels-anni" class="btn btn-secondary">Aperçu rapide</a>
             </p>
 
-            <figure class="media-container">
-                <img src="assets/images/screenshot.svg" alt="Capture d'écran du gameplay d'Anni 2810 montrant une manœuvre orbitale de l'Explorateur Anni autour de la mégastructure alien l'Artefact" width="1920" height="1080">
+            <figure class="media-container" id="visuels-anni">
+                <img src="assets/images/screenshot.svg" alt="Capture d'écran du gameplay d'Anni 2810 montrant une manœuvre orbitale de l'Explorateur Anni autour de la mégastructure alien l'Artefact" width="1920" height="1080" fetchpriority="high" decoding="async">
                 <figcaption>Manœuvre d'approche de l'Explorateur Anni dans le secteur de confinement de l'Artefact — capture in-game du moteur C++ propriétaire Flexarion.</figcaption>
             </figure>
 
@@ -222,11 +245,11 @@
                 <span class="genre-tag">Roguelike</span>
                 <span class="genre-tag">Exploration</span>
                 <span class="genre-tag">Survie spatiale</span>
-                <span class="status-badge status-active" style="position:static">En développement — 2027</span>
+                <span class="status-badge status-active status-badge-inline">En développement — 2027</span>
             </p>
 
             <figure class="media-container">
-                <img src="assets/images/nexus-void.svg" alt="Concept visuel officiel de Nexus Void, roguelike d'exploration spatiale par Flexarion" width="1200" height="675">
+                <img src="assets/images/nexus-void.svg" alt="Concept visuel officiel de Nexus Void, roguelike d'exploration spatiale par Flexarion" loading="lazy" decoding="async" width="1200" height="675">
                 <figcaption>Concept visuel officiel de Nexus Void &mdash; Exploration de singularités et de nébuleuses procédurales en vue isométrique.</figcaption>
             </figure>
 
@@ -276,11 +299,11 @@
                 <span class="genre-tag">FPS Tactique</span>
                 <span class="genre-tag">Coopératif 1-4</span>
                 <span class="genre-tag">Horreur Sci-Fi</span>
-                <span class="status-badge status-dev" style="position:static">Pré-production — 2028</span>
+                <span class="status-badge status-dev status-badge-inline">Pré-production — 2028</span>
             </p>
 
             <figure class="media-container">
-                <img src="assets/images/helios-protocol.svg" alt="Concept visuel officiel d'Helios Protocol, FPS spatial coopératif par Flexarion" width="1200" height="675">
+                <img src="assets/images/helios-protocol.svg" alt="Concept visuel officiel d'Helios Protocol, FPS spatial coopératif par Flexarion" loading="lazy" decoding="async" width="1200" height="675">
                 <figcaption>Concept visuel officiel d'Helios Protocol &mdash; Station spatiale orbitale en dérive thermique autour d'une étoile mourante.</figcaption>
             </figure>
 
@@ -324,11 +347,11 @@
                 <span class="genre-tag">Puzzle</span>
                 <span class="genre-tag">Aventure Narrative</span>
                 <span class="genre-tag">Science-Fiction</span>
-                <span class="status-badge status-concept" style="position:static">Prototype — 2028</span>
+                <span class="status-badge status-concept status-badge-inline">Prototype — 2028</span>
             </p>
 
             <figure class="media-container">
-                <img src="assets/images/chronos-drift.svg" alt="Concept visuel officiel de Chronos Drift, puzzle temporel par Flexarion" width="1200" height="675">
+                <img src="assets/images/chronos-drift.svg" alt="Concept visuel officiel de Chronos Drift, puzzle temporel par Flexarion" loading="lazy" decoding="async" width="1200" height="675">
                 <figcaption>Concept visuel officiel de Chronos Drift &mdash; Ondes d'entropie et distorsions temporelles à bord du vaisseau générationnel.</figcaption>
             </figure>
 
@@ -372,11 +395,11 @@
                 <span class="genre-tag">City-Builder</span>
                 <span class="genre-tag">Simulation</span>
                 <span class="genre-tag">Stratégie</span>
-                <span class="status-badge status-idle" style="position:static">Concept — 2029</span>
+                <span class="status-badge status-idle status-badge-inline">Concept — 2029</span>
             </p>
 
             <figure class="media-container">
-                <img src="assets/images/stellar-forge.svg" alt="Concept visuel officiel de Stellar Forge, city-builder spatial par Flexarion" width="1200" height="675">
+                <img src="assets/images/stellar-forge.svg" alt="Concept visuel officiel de Stellar Forge, city-builder spatial par Flexarion" loading="lazy" decoding="async" width="1200" height="675">
                 <figcaption>Concept visuel officiel de Stellar Forge &mdash; Minage d'astéroïde dans la ceinture de Kuiper et routes de transfert orbitales.</figcaption>
             </figure>
 
@@ -414,7 +437,7 @@
 
     <footer>
         <nav aria-label="Pied de page">
-            <a href="index.html">Accueil</a>
+            <a href="./">Accueil</a>
             <a href="studio.html">Le Studio</a>
             <a href="anni-2810.html">Anni 2810</a>
             <a href="jeux.html">Catalogue</a>
@@ -425,7 +448,7 @@
         <p>&copy; 2026 Studio Flexarion &mdash; Tous droits réservés. Studio de développement indépendant de jeux vidéo de science-fiction, Aix-en-Provence, France.</p>
     </footer>
 
-    <script>document.querySelector('.menu-toggle').addEventListener('click',function(){this.classList.toggle('active');document.querySelector('nav ul').classList.toggle('nav-open');this.setAttribute('aria-expanded',this.classList.contains('active'))})</script>
+    <script defer src="assets/scripts/main.js"></script>
 </body>
 </html>
 
